@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segurança Digital para Idosos</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <!-- MENU DE ACESSIBILIDADE -->
+    <nav class="barra-acessibilidade" aria-label="Controles de Acessibilidade">
+        <button id="btnAumentaTexto" class="botao-controle" title="Aumentar texto">A+</button>
+        <button id="btnDiminuiTexto" class="botao-controle" title="Diminuir texto">A-</button>
+        <button id="btnVoz" class="botao-controle botao-leitura" >🔊</button>
+    </nav>
+
+    <main>
+
+        <!-- 1. INÍCIO -->
+        <section class="banner">
+            <h1>Cursos de Faculdade</h1>
+            <p style="margin-bottom: 30px;">Tenha certeza doque quer.</p>
+            <a href="#contato-ajuda" class="botao-ajuda">PRECISO DE AJUDA PARA ESCOLHER O CURSO</a>
+        </section>
+
+        <div class="conteudo">
+
+            <div class="modal-fundo">
+
+                <!-- SEÇÃO DE DESTINO DO BOTÃO DE AJUDA -->
+                <section id="contato-ajuda" style="margin-top: 60px; background: #eef;" class="modal-conteudo">
+                    <h2 style="margin-top: 0;">O que fazer agora?</h2>
+                    <p>Se você acha que caiu em um golpe ou está com medo de uma mensagem:</p>
+                    <ol>
+                        <li><strong>Pare tudo o que está fazendo.</strong></li>
+                        <li><strong>Ligue para um filho, neto ou amigo próximo.</strong></li>
+                        <li><strong>Ligue para o seu banco</strong> usando o número que está atrás do seu cartão.</li>
+                        <li><strong>Registre um Boletim de Ocorrência</strong> na delegacia mais próxima ou pela
+                            internet.
+                        </li>
+                    </ol>
+                    <button class="botao-ajuda botao-fechar">Fechar</button>
+                </section>
+            </div>
+
+
+            <!-- 2. DICAS IMPORTANTES -->
+            <section id="dicas">
+                <h2>Dicas Importantes</h2>
+                <div class="grade-dicas">
+                    <div class="cartao-dica">
+                        <strong>Escolha uma área que combine com você</strong>
+                        Pense nas matérias de que gosta, no tipo de trabalho que imagina fazer e no que é importante para você.
+                    </div>
+                    <div class="cartao-dica">
+                        <strong>Foque no Enem</strong>
+                        o Enem é a principal forma de entrar em faculdades públicas no Brasil. Além ajuda com bolsas em faculdades privadas por todo o país.
+                    </div>
+                    <div class="cartao-dica">
+                        <strong>Monte uma rotina de estudos</strong>
+                        Mesmo 1–2 horas por dia, com constância, pode fazer muita diferença.
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. COMO SABER QUAL CURSO COMBINA COMIGO?-->
+            <section id="direitos">
+                <h2>Como saber qual curso combina comigo?</h2>
+                <div class="caixa-direitos">
+                    <ul>
+                        <li><strong>Pense no que você gosta</strong> Pergunte a si mesmo: Qual materia eu vou bem?
+                           
+                            Prefiro lidar com pessoas, números, máquinas, computadores, animais ou ideias?
+
+                            Gosto de resolver problemas ou de criar coisas?
+
+                            Prefiro trabalhar sozinho ou em equipe?.</li>
+                        <li><strong>Observe suas habilidades</strong> Comunicação e argumentação → Direito, Jornalismo, Marketing, Relações Públicas.
+Matemática e lógica → Engenharia, Computação, Economia, Contabilidade.
+Biologia e cuidado com pessoas → Enfermagem, Medicina, Fisioterapia, Biomedicina.
+Criatividade → Design, Arquitetura, Publicidade, Artes.
+Tecnologia → Sistemas de Informação, Ciência da Computação, Engenharia de Software.
+Organização e negócios → Administração, Contabilidade, Economia.</li>
+                        <li><strong>Imagine sua rotina profissional</strong> Isso é muito importante. Não pense apenas "qual matéria eu gosto?", mas:
+
+"Como eu gostaria que fosse meu dia de trabalho daqui a alguns anos?"
+
+Você se imagina em um escritório? Laboratório? Hospital? Escola? Empresa? Trabalhando no computador? Conversando com pessoas? Viajando?</li>
+                        <li><strong>Não escolha só pelo salário</strong> Salário e mercado de trabalho importam, mas escolher exclusivamente por isso pode fazer você se arrepender. O ideal é encontrar algo que tenha interesse + aptidão + boas perspectivas para você.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 4. FACULDADES NO BRASIL -->
+            <section id="golpes">
+                <h2>Melhores Faculdades do Brasil</h2>
+                <ul class="alerta-golpe">
+                    <li><strong>Públicas:</strong> 
+                        <p>USP — Universidade de São Paulo</p>
+                        <p>Unicamp — Universidade Estadual de Campinas</p>
+                        <p>UFRGS — Universidade Federal do Rio Grande do Sul</p>
+                        <p>UFMG — Universidade Federal de Minas Gerais</p>
+                        <p>UFRJ — Universidade Federal do Rio de Janeiro</p>
+                        <p>Unesp — Universidade Estadual Paulista</p>
+                    </li>
+                    <li><strong>Privadas:</strong> 
+                        <p>PUCRS — Pontifícia Universidade Católica do Rio Grande do Sul</p>
+                        <p>PUC-Rio — Pontifícia Universidade Católica do Rio de Janeiro</p>
+                        <p>PUCPR — Pontifícia Universidade Católica do Paraná</p>
+                        <p>Unisinos — Universidade do Vale do Rio dos Sinos</p>
+                        <p>Mackenzie — Universidade Presbiteriana Mackenzie</p>
+                    </li>
+                </ul>
+            </section>
+
+
+
+        </div>
+
+        <footer>
+            <p><strong>Guia para entar na faculdade</strong></p>
+            <p>Não desista de tentar.</p>
+        </footer>
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
